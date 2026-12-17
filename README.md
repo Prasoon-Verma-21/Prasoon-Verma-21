@@ -83,7 +83,7 @@ Some things I've recently built:
 ### 📈 Contribution Activity
 
 <div align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Prasoon-Verma-21&theme=react-dark&hide_border=true&bg_color=0D1117&color=FF1493&line=00BFFF&point=FFFFFF" width="95%"/>
+<img src="https://gitshine.com/graph?username=Prasoon-Verma-21&theme=react-dark&hide_border=true&bg_color=0D1117&color=FF1493&line=00BFFF&point=FFFFFF" width="95%"/>
 </div>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:FF1493,100:00BFFF&height=3&section=header" width="100%"/>
